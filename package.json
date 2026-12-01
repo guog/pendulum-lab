@@ -28,7 +28,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
-    "@types/node": "26.0.0",
+    "@types/node": "26.6.11",
     "husky": "9.1.7",
     "markdownlint-cli2": "0.24.0",
     "mdast-util-from-markdown": "2.1.0",
